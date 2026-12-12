@@ -9,6 +9,7 @@ The complete list of all the problems solved on leetcode
 | [0015-3sum](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0016-3sum-closest) |
 | [0031-next-permutation](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0031-next-permutation) |
+| [0049-group-anagrams](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0075-sort-colors) |
@@ -67,6 +68,7 @@ The complete list of all the problems solved on leetcode
 | [0003-longest-substring-without-repeating-characters](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0013-roman-to-integer) |
+| [0049-group-anagrams](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0049-group-anagrams) |
 | [0067-add-binary](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0067-add-binary) |
 | [0076-minimum-window-substring](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0076-minimum-window-substring) |
 | [0151-reverse-words-in-a-string](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0151-reverse-words-in-a-string) |
@@ -82,6 +84,7 @@ The complete list of all the problems solved on leetcode
 | [0003-longest-substring-without-repeating-characters](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0013-roman-to-integer) |
+| [0049-group-anagrams](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0076-minimum-window-substring) |
 | [0141-linked-list-cycle](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0142-linked-list-cycle-ii) |
@@ -93,6 +96,7 @@ The complete list of all the problems solved on leetcode
 | ------- |
 | [0015-3sum](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0016-3sum-closest) |
+| [0049-group-anagrams](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0075-sort-colors) |
 | [0922-sort-array-by-parity-ii](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0922-sort-array-by-parity-ii) |
 | [2785-sort-vowels-in-a-string](https://github.com/vermadeepchandra7-design/leetcode/tree/master/2785-sort-vowels-in-a-string) |
