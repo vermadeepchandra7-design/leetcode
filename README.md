@@ -12,6 +12,7 @@ The complete list of all the problems solved on leetcode
 | [0049-group-anagrams](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0056-merge-intervals) |
+| [0057-insert-interval](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0057-insert-interval) |
 | [0066-plus-one](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0075-sort-colors) |
 | [0118-pascals-triangle](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0118-pascals-triangle) |
