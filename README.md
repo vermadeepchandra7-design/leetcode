@@ -11,6 +11,7 @@ The complete list of all the problems solved on leetcode
 | [0031-next-permutation](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0031-next-permutation) |
 | [0049-group-anagrams](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0053-maximum-subarray) |
+| [0056-merge-intervals](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0056-merge-intervals) |
 | [0066-plus-one](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0075-sort-colors) |
 | [0118-pascals-triangle](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0118-pascals-triangle) |
@@ -97,6 +98,7 @@ The complete list of all the problems solved on leetcode
 | [0015-3sum](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0016-3sum-closest) |
 | [0049-group-anagrams](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0049-group-anagrams) |
+| [0056-merge-intervals](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0075-sort-colors) |
 | [0922-sort-array-by-parity-ii](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0922-sort-array-by-parity-ii) |
 | [2785-sort-vowels-in-a-string](https://github.com/vermadeepchandra7-design/leetcode/tree/master/2785-sort-vowels-in-a-string) |
@@ -203,4 +205,8 @@ The complete list of all the problems solved on leetcode
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0053-maximum-subarray) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
