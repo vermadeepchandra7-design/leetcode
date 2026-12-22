@@ -27,6 +27,7 @@ The complete list of all the problems solved on leetcode
 | [0942-di-string-match](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0942-di-string-match) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/vermadeepchandra7-design/leetcode/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/vermadeepchandra7-design/leetcode/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/vermadeepchandra7-design/leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1480-running-sum-of-1d-array](https://github.com/vermadeepchandra7-design/leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/vermadeepchandra7-design/leetcode/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/vermadeepchandra7-design/leetcode/tree/master/2161-partition-array-according-to-given-pivot) |
@@ -103,6 +104,7 @@ The complete list of all the problems solved on leetcode
 | [0056-merge-intervals](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0075-sort-colors) |
 | [0922-sort-array-by-parity-ii](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0922-sort-array-by-parity-ii) |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/vermadeepchandra7-design/leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2706-buy-two-chocolates](https://github.com/vermadeepchandra7-design/leetcode/tree/master/2706-buy-two-chocolates) |
 | [2785-sort-vowels-in-a-string](https://github.com/vermadeepchandra7-design/leetcode/tree/master/2785-sort-vowels-in-a-string) |
 ## Math
@@ -213,4 +215,8 @@ The complete list of all the problems solved on leetcode
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0056-merge-intervals) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/vermadeepchandra7-design/leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 <!---LeetCode Topics End-->
