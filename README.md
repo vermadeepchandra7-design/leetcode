@@ -120,6 +120,7 @@ The complete list of all the problems solved on leetcode
 | [0066-plus-one](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0067-add-binary) |
 | [0189-rotate-array](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0189-rotate-array) |
+| [0319-bulb-switcher](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0877-stone-game) |
 | [1952-three-divisors](https://github.com/vermadeepchandra7-design/leetcode/tree/master/1952-three-divisors) |
@@ -227,4 +228,8 @@ The complete list of all the problems solved on leetcode
 |  |
 | ------- |
 | [0986-interval-list-intersections](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0986-interval-list-intersections) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
