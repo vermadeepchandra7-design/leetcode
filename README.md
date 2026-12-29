@@ -78,6 +78,7 @@ The complete list of all the problems solved on leetcode
 | [0067-add-binary](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0067-add-binary) |
 | [0076-minimum-window-substring](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0076-minimum-window-substring) |
 | [0151-reverse-words-in-a-string](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0151-reverse-words-in-a-string) |
+| [0389-find-the-difference](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0389-find-the-difference) |
 | [0424-longest-repeating-character-replacement](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0942-di-string-match](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0942-di-string-match) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/vermadeepchandra7-design/leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -95,6 +96,7 @@ The complete list of all the problems solved on leetcode
 | [0076-minimum-window-substring](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0076-minimum-window-substring) |
 | [0141-linked-list-cycle](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0142-linked-list-cycle-ii) |
+| [0389-find-the-difference](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0389-find-the-difference) |
 | [0424-longest-repeating-character-replacement](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0904-fruit-into-baskets](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0904-fruit-into-baskets) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/vermadeepchandra7-design/leetcode/tree/master/1832-check-if-the-sentence-is-pangram) |
@@ -106,6 +108,7 @@ The complete list of all the problems solved on leetcode
 | [0049-group-anagrams](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0075-sort-colors) |
+| [0389-find-the-difference](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0389-find-the-difference) |
 | [0922-sort-array-by-parity-ii](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0922-sort-array-by-parity-ii) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/vermadeepchandra7-design/leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2706-buy-two-chocolates](https://github.com/vermadeepchandra7-design/leetcode/tree/master/2706-buy-two-chocolates) |
@@ -204,6 +207,7 @@ The complete list of all the problems solved on leetcode
 | ------- |
 | [0067-add-binary](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0067-add-binary) |
 | [0287-find-the-duplicate-number](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0287-find-the-duplicate-number) |
+| [0389-find-the-difference](https://github.com/vermadeepchandra7-design/leetcode/tree/master/0389-find-the-difference) |
 ## Pigeonhole Principle
 |  |
 | ------- |
