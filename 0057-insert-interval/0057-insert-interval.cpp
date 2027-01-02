@@ -1,70 +1,51 @@
 class Solution {
 public:
-    /*
-    1. Sabse pehle intervals ka size n lo, ek empty result vector banao aur i =
-    0 se start karo.
+/*
+Approach:
+1. Traverse the sorted intervals using a while loop.
+2. Compare the current interval with newInterval.
+3. If current interval ends before newInterval starts, move to the next interval.
+4. If current interval starts after newInterval ends, insert newInterval at the current position.
+5. Return immediately after insertion to maintain sorted order.
+6. If intervals overlap, update the start using min() and end using max().
+7. Erase the current overlapping interval and continue merging at the same index.
+8. Finally, append the merged newInterval and return the updated intervals.
+*/
+    vector<vector<int>> insert(vector<vector<int>>& intervals, vector<int>& newInterval) {
 
-    2. Ab check karo ki current interval ka end, newInterval ke start se chhota
-    hai ya nahi.
+      /* Brute force Approach */
 
-    3. Agar chhota hai, toh iska matlab interval merge nahi hoga, simply result
-    mein push karo aur i++ karo.
+      int i = 0 ;
 
-    4. Agar current interval ka start, newInterval ke end se bada hai, toh
-    merging possible nahi hai. Loop break kar do.
+      while(i < intervals.size()){
 
-    5. Otherwise, dono intervals overlap kar rahe hain, toh newInterval ke start
-    ko min() aur end ko max() se update karke merge karo.
-
-    6. Merging ke baad i++ karte hue next interval check karo, jab tak saare
-    overlapping intervals merge na ho jaayein.
-
-    7. Ab final merged newInterval ko result vector mein push kar do.
-
-    8. Finally, remaining intervals ko result mein push karo aur result vector
-    return kar do.
-    */
-    vector<vector<int>> insert(vector<vector<int>>& intervals,
-                               vector<int>& newInterval) {
-
-        int n = intervals.size();
-        vector<vector<int>> result;
-
-        int i = 0;
-
-        // Add all intervals that come before newInterval
-        while (i < n) {
-
-            if (intervals[i][1] < newInterval[0]) {
-
-                result.push_back(intervals[i]);
-            } else if (intervals[i][0] > newInterval[1]) {
-
-                break;
-            } else {
-
-                // Merge overlapping intervals
-                newInterval[0] = min(newInterval[0], intervals[i][0]);
-                newInterval[1] = max(newInterval[1], intervals[i][1]);
-            }
+        if(intervals[i][1] < newInterval[0]){
 
             i++;
         }
+        else if(intervals[i][0] > newInterval[1]){
 
-        // Add the merged interval
-        result.push_back(newInterval);
-
-        // Add all remaining intervals
-        while (i < n) {
-
-            result.push_back(intervals[i]);
-            i++;
+            intervals.insert(intervals.begin()+i , newInterval);
+            return intervals; 
         }
+        else{
 
-        return result;
+            /* Overlapping exist in this case */
+
+            newInterval[0] = min(newInterval[0] , intervals[i][0]);
+            newInterval[1] = max(newInterval[1] , intervals[i][1]);
+        /* now erase the interval which got merge with newInterval at index i*/
+           
+           intervals.erase(intervals.begin()+i);
+        }
+      }
+
+      intervals.push_back(newInterval);
+
+      return intervals;  
     }
 };
 /*
- Time complexity  : O(n)
- space complexity : O(n)
- */
+  Time Complexity  : O(n^2)
+  Space complexity : O(1)
+*/
